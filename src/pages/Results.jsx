@@ -14,7 +14,6 @@ export default function Results() {
   const correct = questions.filter((q, i) => answers[i] === q.answer).length
   const percent = total ? Math.round((correct / total) * 100) : 0
 
-  // Saved once per attempt: the updater ignores an id that is already stored
   useEffect(() => {
     if (!finished) return
     const attempt = {
